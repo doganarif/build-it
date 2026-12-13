@@ -1,3 +1,5 @@
+![BuildIt — A Next.js starter with auth and payments](https://raw.githubusercontent.com/doganarif/build-it/main/.github/cover.png)
+
 # BuildIt - Next.js 15 Boilerplate
 
 A comprehensive Next.js 15 boilerplate with authentication, database integration, payment processing, and modern UI components.
